@@ -1,0 +1,83 @@
+[PASS] carry 2-cocycle mod p=3: True
+[PASS] carry 2-cocycle mod p=5: True
+[PASS] carry 2-cocycle mod p=7: True
+[PASS] carry 2-cocycle mod p=11: True
+[PASS] gauge change adds coboundary: True
+[PASS] non-splitting Z/9 -> Z/3: True
+[PASS] non-splitting Z/25 -> Z/5: True
+[PASS] non-splitting Z/49 -> Z/7: True
+[PASS] non-splitting Z/121 -> Z/11: True
+[PASS] defect CP equals useful QFT mass: True :: cp=0.5555555555555556, mass=0.5555555555555556
+[PASS] inter-coset collisions cancel in H^perp mass: True :: direct=0.333333333333, cp_avg=0.333333333333
+[PASS] trivial-character subtraction / variance identity: True :: CP_H=5/9, CP_G=5/36, NT=5/12
+[PASS] random-oracle nontrivial mass scaling: True :: empirical=7/24, formula=7/24
+[PASS] abort nontrivial mass variance formula: True :: NT=17/72, varsum=17/72
+[PASS] quantum side-info Gram functional: True :: Gamma=0.426776695297
+[PASS] side-information pairwise overlap bound: True :: Gamma=0.003481087891, rho=-0.307332869978, bound=0.128444753348
+[PASS] quantum side-info nontrivial variance identity: True :: M_Hperp=0.290892665417, M_1=0.263114887639, NT=0.027777777778
+[PASS] same reductions but different isometric coupling mass: True :: rho=I/2, Gamma_identical=1, Gamma_orthogonal=1/2
+[PASS] phase restriction map fibers have Hperp size: True
+[PASS] random-oracle non-injective CP formula: True :: empirical=13/24, formula=13/24
+[PASS] abort branch CP formula: True :: cp_total=33/50, formula=33/50
+[PASS] compression-robust flat-oracle special case: True :: cp_avg=1.0
+[PASS] abort-filtered FS total collision calculation: True :: cp_total=7/12, bits=0.778
+[PASS] pairwise-independent affine label CP: True :: empirical=11/25, formula=11/25
+[PASS] phase-kickback unshifted expectation: True :: empirical=0.388888888889, cp=0.388888888889
+[PASS] global phase-kickback variance identity: True :: M_Hperp=0.625000000000, CP_H=0.625000000000, M1=0.187500000000, CP_G=0.187500000000
+[PASS] phase theorem conjugation convention: True
+[PASS] phase aggregate candidate-set bound: True :: avg=0.625000000000, bound=0.750000000000
+[PASS] retained transcript orthogonal label mass: True :: gram=7/18, cp=7/18
+[PASS] local no-wrap windows have zero carry: True
+[PASS] deterministic quotient decoding toy: True
+[PASS] QROM protocol-obligation accounting toy: True :: residual_component=103/3200, budget=79/1600, E_NT=11/320
+[PASS] measured residual Fourier repetitions: True
+[PASS] amplitude-amplification envelope: True
+[PASS] accept-conditioned branch normalization: True :: raw_avg_cp=3/8, accept_avg_cp=1/2
+[PASS] residual channel mass functional classical NT: True :: NT=1/12
+
+Mass exponent and conditional marked-event query exponent:
+h_def | lambda | h_mass | h_mark
+   32 |    128 |  32.000 |  16.000
+   64 |    128 |  64.000 |  32.000
+   96 |    128 |  96.000 |  48.000
+  128 |    128 | 127.000 |  63.500
+  160 |    128 | 128.000 |  64.000
+  128 |    256 | 128.000 |  64.000
+  192 |    256 | 192.000 |  96.000
+  256 |    256 | 255.000 | 127.500
+  192 |    512 | 192.000 |  96.000
+  256 |    512 | 256.000 | 128.000
+[PASS] mass exponent table sanity: True
+[PASS] locally flat exposed channel has no nontrivial mass: True
+[PASS] simulation distance bounds residual event probabilities: True :: diff=0, tv=1/8
+[PASS] recorded-query Gram adapter toy: True :: Gamma=0.640165042945
+[PASS] orthogonal recorded labels reduce to CP: True :: Gamma=0.375000000000, CP=0.375000000000
+[PASS] destructive recording can collapse coset coherence: True
+[PASS] marked-event amplitude amplification envelope arithmetic: True
+[PASS] different hidden subgroups require different useful Fourier markers: True :: A1={2, 4, 6}, A2={4}
+[PASS] bit-budget measured-restart rule arithmetic: True
+[PASS] bit-budget marked-event square-root rule arithmetic: True
+[PASS] bit-budget marked exponent halves only under marker assumption: True
+[PASS] conditional Renyi-2 convention equals average collision mass: True
+[PASS] trace-distance/TV convention bounds every event: True
+[PASS] coset-uniform abort atom contributes zero nontrivial mass: True
+[PASS] weighted coset functionals obey variance identity: True :: CP_pi=3/5, CPG_pi=9/25, NT_pi=6/25
+[PASS] selected normalized coset mass differs from weighted variance ledger: True :: NT_weighted=9/50, literal_selected=1/2
+[PASS] coherent nonuniform coset amplitudes are not classical weighted mixtures: True :: NT_classical=0.0, NT_coherent=1.000000000000
+[PASS] branch-weighted residual accounting: True :: full=1/16, residual_prob=7/10, conditional=5/56
+[PASS] engineering residual-budget envelope: True :: Mres=9/2048, measured_bound=2343/51200, marked_branch=441/2048, marked_envelope=441/2048
+[PASS] residual-mass certificate ledger arithmetic: True :: ledger=419/32000, direct_mass=11/1280
+[PASS] nonsymmetric 2-cocycle gives associative nonabelian extension: True
+[PASS] additive L_ext residual accounting convention: True :: bound=111/1600, expected_mass=11/320
+[PASS] global imported loss is not duplicated across branches: True :: split_sum=1/100, global=1/100, duplicated_sum=3/100
+[PASS] phase zero mean requires nontrivial output alphabet: True
+[PASS] missed channel requires joint residual recomputation: True :: NT(D1)=0.0, NT(D1,D2)=0.5
+[PASS] ML-DSA FIPS parameter arithmetic: True :: ML-DSA-44: beta=78, gamma2=95232; ML-DSA-65: beta=196, gamma2=261888; ML-DSA-87: beta=120, gamma2=261888
+[PASS] ML-DSA z/r0 window bit table: True :: ML-DSA-44: hz=0.885043, hr0=1.218261, reps=4.296923; ML-DSA-65: hz=0.692243, hr0=1.663320, reps=5.117937; ML-DSA-87: hz=0.594264, hr0=1.359803, reps=3.874652
+[PASS] ML-DSA local no-wrap inequalities: True :: ML-DSA-44: z_guard=True, z_nowrap=True, r_nowrap=True; ML-DSA-65: z_guard=True, z_nowrap=True, r_nowrap=True; ML-DSA-87: z_guard=True, z_nowrap=True, r_nowrap=True
+[PASS] ML-DSA negative-control abort mass: True :: public_uniform_NT=0, nonpublic_varying_toy_NT=3/25 (toy only)
+[PASS] ML-DSA uniform abort summary table: True :: ML-DSA-44: NT=0; ML-DSA-65: NT=0; ML-DSA-87: NT=0
+[PASS] ML-DSA raw abort collision bit table: True :: ML-DSA-44: raw_bits=0.774046; ML-DSA-65: raw_bits=0.629747; ML-DSA-87: raw_bits=0.867793
+[PASS] external residual day-rate exposure debits: True :: 1/s: debit=16.398744; 10/s: debit=19.720672; 100/s: debit=23.042600; 1000/s: debit=26.364528; 10000/s: debit=29.686456; 1000000/s: debit=36.330312
+
+All finite CAS checks passed. These are algebraic sanity checks, not a QROM extraction proof.
